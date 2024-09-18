@@ -3,7 +3,7 @@
 
 ![Entrance](images/Entrance.jpg)
 
-
+<code style="color : red">1.</code>
 $\textcolor{red}{\text{1.}}$ Поле для ввода логина  
 $\textcolor{red}{\text{2.}}$ Поле для ввода пароля  
 $\textcolor{red}{\text{3.}}$ Выпадающий список для выбора игрового сервера. Для игры на тестовом сервере выберите "Testing" в конце списка.  
